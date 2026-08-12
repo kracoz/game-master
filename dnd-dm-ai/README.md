@@ -9,7 +9,7 @@ AI-powered Dungeon Master for Dungeons & Dragons tabletop RPG with customizable 
 - **Customizable DM Rules**: Configure the AI Dungeon Master's behavior for each campaign
 - **AI Chat Interface**: Interact with an AI Dungeon Master through natural language
 - **Campaign Persistence**: Save and continue your adventures across sessions
-- **Multi-Provider Support**: OpenAI, DeepSeek (free), Qwen (free) API support
+- **Free LLM Support**: DeepSeek (free tier), Qwen (free tier) API support
 
 ## Project Structure
 
@@ -32,7 +32,7 @@ dnd-dm-ai/
 - FastAPI (Python)
 - LangChain for AI orchestration
 - SQLite/PostgreSQL for data persistence
-- OpenAI API / DeepSeek / Qwen support
+- DeepSeek / Qwen free API support
 
 ## Quick Start
 
@@ -56,15 +56,8 @@ npm run dev
 
 Create a `.env` file in the backend directory:
 
-### Option 1: OpenAI (Paid)
-```
-OPENAI_API_KEY=your_openai_api_key_here
-LLM_MODEL=gpt-4
-DATABASE_URL=sqlite:///./dnd_dm.db
-```
-
-### Option 2: DeepSeek (Free/Cheaper models)
-DeepSeek provides free or very affordable LLM models that are compatible with OpenAI's API format.
+### Option 1: DeepSeek (Free Tier)
+DeepSeek provides free LLM models with generous limits, perfect for D&D gameplay.
 
 1. Get your free API key from [DeepSeek Platform](https://platform.deepseek.com/)
 2. Configure your `.env` file:
@@ -76,17 +69,17 @@ DATABASE_URL=sqlite:///./dnd_dm.db
 ```
 
 **Available DeepSeek Models:**
-- `deepseek-chat` - General purpose chat model (free tier available)
+- `deepseek-chat` - General purpose chat model (recommended, free tier available)
 - `deepseek-coder` - Code-specialized model
 
 **Benefits of DeepSeek:**
 - Free tier with generous limits
-- Compatible with existing OpenAI integration
+- No credit card required
 - Good performance for roleplay and storytelling
-- No credit card required for free tier
+- Easy to get started
 
-### Option 3: Qwen by Alibaba Cloud (Free/Cheaper models)
-Qwen (通义千问) is a powerful LLM series by Alibaba Cloud with competitive performance and free tier options.
+### Option 2: Qwen by Alibaba Cloud (Free Tier)
+Qwen (通义千问) is a powerful LLM series with free tier options and excellent creative writing abilities.
 
 1. Get your free API key from [Alibaba Cloud DashScope](https://dashscope.console.aliyun.com/)
 2. Configure your `.env` file:
@@ -107,8 +100,7 @@ DATABASE_URL=sqlite:///./dnd_dm.db
 - Free tier with daily quotas
 - Excellent multilingual support (Chinese, English, etc.)
 - Strong reasoning and creative writing abilities
-- Compatible with OpenAI API format
-- Good for roleplay and narrative generation
+- Perfect for fantasy storytelling and narrative generation
 
 ## Customizable DM Rules
 
@@ -139,6 +131,22 @@ When creating a new campaign, you can:
 - Homebrew rules for spells and classes
 
 For detailed examples and best practices, see [DM_RULES_GUIDE.md](docs/DM_RULES_GUIDE.md).
+
+## Recommended Free Models for D&D
+
+### Best Free Options:
+- **Qwen Plus** - Excellent for creative storytelling and multilingual support (recommended)
+- **DeepSeek Chat** - Great all-around performer with generous free tier
+
+### For Long Campaigns:
+- **Qwen Long** - Better context retention for ongoing stories
+
+## Getting Started with Free Models
+
+1. Start with DeepSeek (easiest to get started, no credit card required)
+2. Try Qwen for comparison (excellent multilingual support)
+
+Both free providers work with the same codebase - just change the `.env` configuration!
 
 ## License
 

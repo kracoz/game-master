@@ -19,8 +19,10 @@ pip install -r requirements.txt
 # Скопируйте файл переменных окружения
 cp .env.example .env
 
-# Отредактируйте .env и добавьте ваш API ключ OpenAI
-# OPENAI_API_KEY=your_actual_api_key_here
+# Отредактируйте .env и добавьте ваш API ключ (DeepSeek или Qwen)
+# DEEPSEEK_API_KEY=your_actual_api_key_here
+# или
+# QWEN_API_KEY=your_actual_api_key_here
 
 # Инициализируйте базу данных
 python init_db.py
@@ -101,12 +103,24 @@ dnd-dm-ai/
 
 - Python 3.10+
 - Node.js 18+
-- OpenAI API key (для работы ИИ)
+- DeepSeek API key или Qwen API key (для работы ИИ)
 
-## Без OpenAI API
+## Получение API ключей
+
+### DeepSeek (бесплатный/бюджетный вариант)
+1. Получите бесплатный API ключ на [DeepSeek Platform](https://platform.deepseek.com/)
+2. DeepSeek предоставляет щедрый бесплатный тариф с хорошими лимитами
+3. Не требуется кредитная карта для бесплатного тарифа
+
+### Qwen от Alibaba Cloud (бесплатный/бюджетный вариант)
+1. Получите бесплатный API ключ на [Alibaba Cloud DashScope](https://dashscope.console.aliyun.com/)
+2. Qwen предлагает ежедневные бесплатные квоты
+3. Отличная поддержка нескольких языков и креативное письмо
+
+## Работа без API ключа
 
 Проект будет работать без API ключа, но ИИ функции будут ограничены. 
-Для полноценной работы получите ключ на https://platform.openai.com
+Для полноценной работы получите один из бесплатных ключей (DeepSeek или Qwen).
 
 ## License
 
