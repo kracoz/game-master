@@ -1,44 +1,69 @@
-```
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-*.pyc
-.pytest_cache/
-.mypy_cache/
+# Examples and documentation
+docs/examples/
+docs/guides/
 
-# Build artifacts
-dist/
-build/
-target/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Database
-dnd-dm-ai/backend/dnd_dm.db
+# Configuration and data files
+config/
+data/
+secrets/
 
 # Logs
 *.log
 
-# Editor
+# Environment variables
+.env
+.env.local
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+.venv/
+.env/
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
 
 # OS
 .DS_Store
 Thumbs.db
 
+# Build outputs
+dist/
+build/
+target/
+*.so
+*.dylib
+*.dll
+
 # Coverage
-coverage/
-htmlcov/
 .coverage
+htmlcov/
+.coverage.*
+
+# Testing
+.pytest_cache/
+.mypy_cache/
 
 # Compressed files
 *.zip
@@ -63,4 +88,8 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+
+# Temporary files
+*.tmp
+*.temp
+*~
